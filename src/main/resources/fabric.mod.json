@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "paymod",
+  "version": "1.0.0",
+  "name": "PayMod",
+  "description": "Client-side //pay command with customizable currency letters and a list of all spending players.",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.example.paymod.PaymodMod"
+    ],
+    "client": [
+      "com.example.paymod.PaymodClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
